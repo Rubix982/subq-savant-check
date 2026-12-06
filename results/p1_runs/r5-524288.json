@@ -1,0 +1,71 @@
+{
+ "id": "r5-524288",
+ "kind": "rerun",
+ "max_tokens": 128000,
+ "seed": 5,
+ "target_tokens": 524288,
+ "chars": 1598208,
+ "est_tokens": 524543,
+ "answers_expected": {
+  "q1": "HZ-2904-QF",
+  "q4": "NOT FOUND",
+  "q2": "T-727971",
+  "q3": 28
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Bjørn Lund?",
+  "q2": "Ticket T-766403 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-766403 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Henrik Vik?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T07:50:53Z",
+ "t_headers": 9.374,
+ "t_first_chunk": 9.383,
+ "t_first_token": 677.027,
+ "t_total": 677.03,
+ "finish_reason": "length",
+ "usage": {
+  "completion_tokens": 128000,
+  "prompt_tokens": 520899,
+  "total_tokens": 648899,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 128000,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "",
+ "reasoning_chars": 366342,
+ "reasoning": null,
+ "arrivals": {
+  "n": 1,
+  "first": 677.0269268748816,
+  "p10": 677.027,
+  "p50": 677.027,
+  "p90": 677.027,
+  "last": 677.0269268748816
+ },
+ "answers_got": null,
+ "score": {
+  "q1": false,
+  "q2": false,
+  "q4": false,
+  "q3": false,
+  "q3_got": null,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.11609,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/r5-524288.txt (encoded by SubQ; not in the public repository)"
+}

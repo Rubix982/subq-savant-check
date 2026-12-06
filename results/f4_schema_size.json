@@ -1,0 +1,27 @@
+{
+ "tokenizer": "o200k_base",
+ "columns_per_table": 10000,
+ "tables": 700,
+ "bare_names": {
+  "tokens_one_table": 43979,
+  "tokens_per_column": 4.4,
+  "tokens_700_tables": 30785300,
+  "times_savant_4M_window": 7.7
+ },
+ "sql_ddl": {
+  "tokens_one_table": 75299,
+  "tokens_per_column": 7.53,
+  "tokens_700_tables": 52709300,
+  "times_savant_4M_window": 13.2
+ },
+ "sample_columns": [
+  "postal_last_version_employee",
+  "category_level_id_billing",
+  "marketing_department_region",
+  "start_consent_manager",
+  "marketing_currency_threshold_end",
+  "department_reorder_deleted_deleted",
+  "code_last",
+  "level_version"
+ ]
+}

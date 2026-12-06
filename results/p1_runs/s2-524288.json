@@ -1,0 +1,71 @@
+{
+ "id": "s2-524288",
+ "kind": "full",
+ "max_tokens": 32000,
+ "seed": 2,
+ "target_tokens": 524288,
+ "chars": 1598134,
+ "est_tokens": 524519,
+ "answers_expected": {
+  "q1": "EG-6829-SS",
+  "q4": "NOT FOUND",
+  "q2": "T-122702",
+  "q3": 21
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Even Holm?",
+  "q2": "Ticket T-701693 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-701693 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Henrik Moen?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T06:05:10Z",
+ "t_headers": 11.577,
+ "t_first_chunk": 11.582,
+ "t_first_token": 152.15,
+ "t_total": 152.152,
+ "finish_reason": "length",
+ "usage": {
+  "completion_tokens": 32000,
+  "prompt_tokens": 521094,
+  "total_tokens": 553094,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 32000,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "",
+ "reasoning_chars": 96622,
+ "reasoning": null,
+ "arrivals": {
+  "n": 1,
+  "first": 152.15042916685343,
+  "p10": 152.15,
+  "p50": 152.15,
+  "p90": 152.15,
+  "last": 152.15042916685343
+ },
+ "answers_got": null,
+ "score": {
+  "q1": false,
+  "q2": false,
+  "q4": false,
+  "q3": false,
+  "q3_got": null,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.06811,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/s2-524288.txt (encoded by SubQ; not in the public repository)"
+}

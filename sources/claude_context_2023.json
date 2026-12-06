@@ -1,0 +1,11 @@
+{
+ "question": "What were Claude's context windows during 2023, per Anthropic's own announcements?",
+ "fetched": "2026-12-06",
+ "announcements": [
+  {"date": "2023-03-14", "url": "https://www.anthropic.com/news/introducing-claude", "models": "Claude, Claude Instant", "window": null, "note": "no window size stated"},
+  {"date": "2023-05-11", "url": "https://www.anthropic.com/news/100k-context-windows", "models": "Claude", "window": "9K -> 100K", "quote": "expanded Claude's context window from 9K to 100K tokens"},
+  {"date": "2023-07-11", "url": "https://www.anthropic.com/news/claude-2", "models": "Claude 2", "window": "100K", "quote": "Users can input up to 100K tokens in each prompt"},
+  {"date": "2023-11-21", "url": "https://www.anthropic.com/news/claude-2-1", "models": "Claude 2.1", "window": "200K", "quote": "an industry-leading 200K token context window"}
+ ],
+ "mentions_32k": false
+}

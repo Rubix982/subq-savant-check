@@ -1,0 +1,8 @@
+r5-131072: prompt 131071 tokens (est 131,326), ttft 153.439s, total 153.497s, $0.02678 (usage), score {'q1': True, 'q2': True, 'q4': True, 'q3': False, 'q3_got': 12, 'q3_within_10pct': True}, spent $6.162
+r1-524288: prompt 521237 tokens (est 524,553), ttft 615.495s, total 615.538s, $0.11106 (usage), score {'q1': True, 'q2': True, 'q4': True, 'q3': False, 'q3_got': 28, 'q3_within_10pct': False}, spent $6.274
+r2-524288: prompt 521094 tokens (est 524,519), ttft 629.332s, total 629.365s, $0.11611 (usage), score {'q1': False, 'q2': False, 'q4': False, 'q3': False, 'q3_got': None, 'q3_within_10pct': False}, spent $6.390
+r4-524288: prompt 521073 tokens (est 524,531), ttft 302.381s, total 302.394s, $0.07883 (usage), score {'q1': True, 'q2': True, 'q4': True, 'q3': False, 'q3_got': 47, 'q3_within_10pct': False}, spent $6.468
+r5-524288: prompt 520899 tokens (est 524,543), ttft 677.027s, total 677.03s, $0.11609 (usage), score {'q1': False, 'q2': False, 'q4': False, 'q3': False, 'q3_got': None, 'q3_within_10pct': False}, spent $6.585
+r1-1048576: prompt 1040980 tokens (est 1,048,838), ttft 653.723s, total 653.739s, $0.1681 (usage), score {'q1': False, 'q2': False, 'q4': False, 'q3': False, 'q3_got': None, 'q3_within_10pct': False}, spent $6.753
+r4-1048576: prompt 1040435 tokens (est 1,048,810), ttft 699.543s, total 699.545s, $0.16804 (usage), score {'q1': False, 'q2': False, 'q4': False, 'q3': False, 'q3_got': None, 'q3_within_10pct': False}, spent $6.921
+spent so far $6.921

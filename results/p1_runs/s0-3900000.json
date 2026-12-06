@@ -1,0 +1,63 @@
+{
+ "id": "s0-3900000",
+ "seed": 0,
+ "target_tokens": 3900000,
+ "chars": 11883442,
+ "est_tokens": 3900232,
+ "answers_expected": {
+  "q1": "TF-2542-PD",
+  "q4": "NOT FOUND",
+  "q2": "T-287293",
+  "q3": 18
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Anders Grønli?",
+  "q2": "Ticket T-993760 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-993760 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Ingrid Lie?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T05:39:47Z",
+ "t_headers": 17.547,
+ "t_first_token": 203.226,
+ "t_total": 203.403,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 20132,
+  "prompt_tokens": 3866562,
+  "total_tokens": 3886694,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 20099,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\":\"TF-2542-PD\",\"q2\":\"T-874774\",\"q3\":288,\"q4\":\"NOT FOUND\"}",
+ "reasoning_chars": 88634,
+ "answers_got": {
+  "q1": "TF-2542-PD",
+  "q2": "T-874774",
+  "q3": 288,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": false,
+  "q4": true,
+  "q3": false,
+  "q3_got": 288,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.39672,
+ "cost_basis": "usage"
+}

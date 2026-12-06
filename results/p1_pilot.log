@@ -1,0 +1,4 @@
+s0-131072: prompt 128587 tokens (est 131,319), ttft Nones, total 46.147s, $0.01619 (usage), score {'q1': True, 'q2': True, 'q4': True, 'q3': False, 'q3_got': 25, 'q3_within_10pct': True}, spent $0.016
+s0-1048576: prompt 1040450 tokens (est 1,048,798), ttft 95.833s, total 95.88s, $0.11167 (usage), score {'q1': True, 'q2': True, 'q4': True, 'q3': False, 'q3_got': 78, 'q3_within_10pct': False}, spent $0.128
+s0-3900000: prompt 3866562 tokens (est 3,900,232), ttft 203.226s, total 203.403s, $0.39672 (usage), score {'q1': True, 'q2': False, 'q4': True, 'q3': False, 'q3_got': 288, 'q3_within_10pct': False}, spent $0.525
+spent so far $0.525

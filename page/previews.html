@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SubQ check looks</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@600&family=Chakra+Petch:wght@600&family=Courier+Prime&family=IBM+Plex+Mono:wght@500&family=Libre+Franklin:wght@400;600&family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Saira+Semi+Condensed:wght@600&family=Source+Sans+3:wght@400;600&family=Space+Mono&display=swap" rel="stylesheet">
+<style>
+/* VOICE  clinical: a fact check, every number traceable
+   IDEA   three candidate instruments for reading the claim: an oscilloscope, a microfiche reader, a switchboard
+   PICTURE the same real chart (F1, cost per request) drawn in each instrument's own way
+   COLOUR  each look's palette validated for dark grounds (dataviz validator: band, chroma, CVD, contrast)
+   TYPE / LAYOUT  one stacked section per look, full width, chart large, readout beside it */
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#020303;color:#e6e9ea;font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.intro{padding:28px max(5vw,16px) 8px;max-width:1500px;margin:auto}
+.intro h1{font:600 30px/1.1 "Source Sans 3",sans-serif;margin:0 0 6px}
+.intro p{margin:0;max-width:75ch;color:#aab3b6}
+.look{padding:clamp(24px,3.5vw,52px) max(5vw,16px);margin-top:18px}
+.wrap{max-width:1500px;margin:auto}
+.tag{font-size:14px;margin:0 0 14px;opacity:.85}
+.claim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-bottom:22px}
+.claim blockquote{margin:0;font-size:22px;line-height:1.3}
+.claim cite{display:block;font-style:normal;font-size:14px;margin-top:6px;opacity:.75}
+.verdict{font-size:17px}
+.verdict b{font-weight:600}
+.chartrow{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:22px;align-items:start}
+.fig{position:relative;min-height:380px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+.ch{margin:0 0 4px;font-size:21px;line-height:1.2;text-wrap:balance}
+.sub{margin:0 0 12px;font-size:15px;opacity:.8;max-width:90ch}
+.src{font-size:13px;opacity:.7;margin-top:10px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:10px 0 0;font-size:15px}
+.ctl input[type=range]{width:min(320px,100%);height:44px}
+.ctl output{font-variant-numeric:tabular-nums;white-space:nowrap}
+.read{font-size:14px;padding:14px;border-radius:6px}
+.read h4{margin:0 0 8px;font-size:14px;font-weight:600}
+.read .r{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:8px;align-items:center;padding:5px 0}
+.read .sw{width:12px;height:12px;border-radius:50%}
+.read .v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.read .x{grid-column:2/4;font-size:13px;opacity:.75;margin-top:-4px}
+.flow{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:26px}
+.node{position:relative;flex:1 1 200px;padding:12px 14px;border-radius:6px}
+.node b{display:block;font-weight:600;margin-bottom:4px}
+.node span{font-size:13px;opacity:.85}
+.node:not(:last-child)::after{content:"";position:absolute;right:-26px;top:50%;width:18px;height:2px;background:currentColor;opacity:.6}
+.node:not(:last-child)::before{content:"";position:absolute;right:-28px;top:calc(50% - 4px);border:5px solid transparent;border-left:7px solid currentColor;opacity:.6}
+@media(max-width:860px){.claim,.chartrow{grid-template-columns:minmax(0,1fr)}.node:not(:last-child)::after,.node:not(:last-child)::before{display:none}}
+
+/* A: oscilloscope */
+.sc{background:#0e1214;font-family:"Source Sans 3",sans-serif}
+.sc .ch,.sc .claim blockquote{font-family:"Chakra Petch",sans-serif;font-weight:600}
+.sc .tag{font:500 13px "IBM Plex Mono",monospace;color:#8fb0b8}
+.sc .bezel{background:#1b2226;border-radius:14px;padding:14px;box-shadow:inset 0 0 0 1px #2c363b}
+.sc .screen{background:#05080a;border-radius:8px;padding:10px 12px}
+.sc .read{background:#05080a;border:1px solid #2c363b;font-family:"IBM Plex Mono",monospace;font-size:13px}
+.sc .node{background:#05080a;border:1px solid #2c363b;color:#cfe3e8}
+.sc .node:nth-child(1){border-left:3px solid #9ea327}.sc .node:nth-child(2){border-left:3px solid #24abd0}
+.sc .node:nth-child(3){border-left:3px solid #bd3da8}.sc .node:nth-child(4){border-left:3px solid #22b95b}
+.sc input{accent-color:#24abd0}
+
+/* B: microfiche reader */
+.fi{background:#0b0d0c;font-family:"Newsreader",serif;color:#e8e2cf}
+.fi .ch,.fi .claim blockquote{font-family:"Archivo Narrow",sans-serif;font-weight:600}
+.fi .strip{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;background:#4b3f8f;color:#f1ecff;font:15px "Courier Prime",monospace;padding:8px 14px;border-radius:3px 3px 0 0}
+.fi .screen{background:radial-gradient(ellipse at 50% 42%,#1d2422 0%,#121715 55%,#0b0e0d 100%);padding:18px 18px 14px;border-radius:0 0 3px 3px;box-shadow:inset 0 0 60px #000}
+.fi .tag{font:14px "Courier Prime",monospace;opacity:.8}
+.fi .read{background:#121715;border:1px solid #3a3f3a;font-family:"Courier Prime",monospace}
+.fi .node{background:#121715;border:1px dashed #6d6a5c;border-radius:2px}
+.fi .node b{font-family:"Archivo Narrow",sans-serif}
+.fi .grid{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:3px;max-width:420px;margin-top:10px}
+.fi .grid i{aspect-ratio:1.35;background:#1d2422;border:1px solid #2c332f}
+.fi .grid i.on{background:#e8e2cf;border-color:#e8e2cf}
+.fi input{accent-color:#e17f08}
+
+/* C: switchboard */
+.bo{background:#14100c;font-family:"Libre Franklin",sans-serif;color:#efe6d6}
+.bo .ch,.bo .claim blockquote{font-family:"Saira Semi Condensed",sans-serif;font-weight:600}
+.bo .tag,.bo .label{font:13px "Space Mono",monospace;background:#070504;color:#f3eee4;display:inline-block;padding:3px 10px;border-radius:2px}
+.bo .bezel{border:2px solid #8a6d2a;border-radius:10px;padding:14px;background:#0f0c09}
+.bo .read{background:#0f0c09;border:2px solid #8a6d2a;font-family:"Space Mono",monospace;font-size:13px}
+.bo .read .sw{box-shadow:0 0 8px currentColor}
+.bo .node{background:#0f0c09;border:2px solid #8a6d2a;border-radius:24px}
+.bo .panels{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin:4px 0 22px}
+.bo .panel{border:2px solid #3a2e1f;border-radius:8px;padding:10px;background:#100d0a}
+.bo .panel svg{width:100%;height:auto;display:block}
+.bo .panel p{margin:6px 0 0;font-size:14px}
+.bo input{accent-color:#ba9706}
+@media(max-width:600px){.bo .panels{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="intro">
+  <h1>Three looks for the SubQ Savant check</h1>
+  <p>The same claim, verdict, chart and test diagram, drawn three ways. The chart is real (check F1: list prices fetched 6 December 2026). Move the output slider, or point at the chart to read the costs at any prompt length.</p>
+</div>
+
+<section class="look sc" data-look="scope">
+<div class="wrap">
+  <p class="tag">A · Oscilloscope: a graticule screen, channel-coloured traces, a measurement readout</p>
+  <div class="claim">
+    <div><blockquote>“20x lower cost than Sonnet”</blockquote><cite>Alexander Whedon, founder and CEO of Subquadratic, LinkedIn, December 2026</cite></div>
+    <p class="verdict"><b>True per token at list price.</b> Savant charges a twentieth of Sonnet 5.5’s rate for input and for output. Haiku 5.5 charges exactly what Savant charges until a prompt passes 100,000 tokens.</p>
+  </div>
+  <div class="bezel"><div class="screen">
+    <div class="chartrow">
+      <div>
+        <h3 class="ch">A request costs 20× less on Savant than on Sonnet 5.5 at every length, and the same as on Haiku 5.5 up to 100K tokens</h3>
+        <p class="sub">Cost of one request at list price, US dollars, by prompt length. Both axes logarithmic. Lower is better. Claude’s traces stop at its 1M-token window.</p>
+        <div class="fig"><svg role="img" aria-label="Cost per request by prompt length"></svg></div>
+        <div class="ctl"><label>Output tokens per request</label><input type="range" min="0" max="32000" step="1000" value="2000"><output></output></div>
+      </div>
+      <div class="read"></div>
+    </div>
+    <p class="src">Prices: subq.ai/pricing and platform.claude.com/docs/en/about-claude/pricing, fetched 6 Dec 2026. Computed as in scripts/f1_prices.py.</p>
+  </div></div>
+  <div class="flow"><div class="node"><b>Seeded log</b><span>Doc(seed, length): 128K to 3.9M tokens</span></div><div class="node"><b>Four planted questions</b><span>lookup · 3-hop chain · count · absent name</span></div><div class="node"><b>One request</b><span>subq-savant-1.4 · up to 32,000 output tokens</span></div><div class="node"><b>Score and ledger</b><span>exact match · cost from usage · $15 cap</span></div></div>
+</div>
+</section>
+
+<section class="look fi" data-look="fiche">
+<div class="wrap">
+  <p class="tag">B · Microfiche reader: a negative frame on a lit screen, an eye-readable header strip, frame coordinates</p>
+  <div class="strip"><span>SubQ Savant check · claim 4 of 6 · price</span><span>Frame C-07</span></div>
+  <div class="screen">
+    <div class="claim">
+      <div><blockquote>“20x lower cost than Sonnet”</blockquote><cite>Alexander Whedon, founder and CEO of Subquadratic, LinkedIn, December 2026</cite><div class="grid" aria-hidden="true"></div></div>
+      <p class="verdict"><b>True per token at list price.</b> Savant charges a twentieth of Sonnet 5.5’s rate for input and for output. Haiku 5.5 charges exactly what Savant charges until a prompt passes 100,000 tokens.</p>
+    </div>
+    <div class="chartrow">
+      <div>
+        <h3 class="ch">A request costs 20× less on Savant than on Sonnet 5.5 at every length, and the same as on Haiku 5.5 up to 100K tokens</h3>
+        <p class="sub">Cost of one request at list price, US dollars, by prompt length. Both axes logarithmic. Lower is better. Claude’s lines stop at its 1M-token window.</p>
+        <div class="fig"><svg role="img" aria-label="Cost per request by prompt length"></svg></div>
+        <div class="ctl"><label>Output tokens per request</label><input type="range" min="0" max="32000" step="1000" value="2000"><output></output></div>
+      </div>
+      <div class="read"></div>
+    </div>
+    <p class="src">Prices: subq.ai/pricing and platform.claude.com/docs/en/about-claude/pricing, fetched 6 Dec 2026. Computed as in scripts/f1_prices.py.</p>
+    <div class="flow"><div class="node"><b>C-01 · Seeded log</b><span>Doc(seed, length): 128K to 3.9M tokens</span></div><div class="node"><b>C-02 · Four planted questions</b><span>lookup · 3-hop chain · count · absent name</span></div><div class="node"><b>C-03 · One request</b><span>subq-savant-1.4 · up to 32,000 output tokens</span></div><div class="node"><b>C-04 · Score and ledger</b><span>exact match · cost from usage · $15 cap</span></div></div>
+  </div>
+</div>
+</section>
+
+<section class="look bo" data-look="board">
+<div class="wrap">
+  <p class="tag">C · Switchboard: designation strips, jacks and cords, lamps for the series</p>
+  <div class="panels">
+    <div class="panel"><svg data-net="dense" viewBox="0 0 400 200" role="img" aria-label="Eight jacks, every pair connected"></svg><p>Dense attention: every token is compared with every earlier one. 8 lines need 28 cords; 4M tokens would need about 8.8 trillion.</p></div>
+    <div class="panel"><svg data-net="sparse" viewBox="0 0 400 200" role="img" aria-label="Eight jacks, a few pairs connected"></svg><p>Sparse attention: only some pairs are compared (9 cords here). Which pairs SubQ compares is not published; these cords are an illustration.</p></div>
+  </div>
+  <div class="claim">
+    <div><blockquote>“20x lower cost than Sonnet”</blockquote><cite>Alexander Whedon, founder and CEO of Subquadratic, LinkedIn, December 2026</cite></div>
+    <p class="verdict"><b>True per token at list price.</b> Savant charges a twentieth of Sonnet 5.5’s rate for input and for output. Haiku 5.5 charges exactly what Savant charges until a prompt passes 100,000 tokens.</p>
+  </div>
+  <div class="bezel">
+    <div class="chartrow">
+      <div>
+        <h3 class="ch">A request costs 20× less on Savant than on Sonnet 5.5 at every length, and the same as on Haiku 5.5 up to 100K tokens</h3>
+        <p class="sub">Cost of one request at list price, US dollars, by prompt length. Both axes logarithmic. Lower is better. Claude’s lines stop at its 1M-token window.</p>
+        <div class="fig"><svg role="img" aria-label="Cost per request by prompt length"></svg></div>
+        <div class="ctl"><label>Output tokens per request</label><input type="range" min="0" max="32000" step="1000" value="2000"><output></output></div>
+      </div>
+      <div class="read"></div>
+    </div>
+    <p class="src">Prices: subq.ai/pricing and platform.claude.com/docs/en/about-claude/pricing, fetched 6 Dec 2026. Computed as in scripts/f1_prices.py.</p>
+  </div>
+  <div class="flow"><div class="node"><b>Seeded log</b><span>Doc(seed, length): 128K to 3.9M tokens</span></div><div class="node"><b>Four planted questions</b><span>lookup · 3-hop chain · count · absent name</span></div><div class="node"><b>One request</b><span>subq-savant-1.4 · up to 32,000 output tokens</span></div><div class="node"><b>Score and ledger</b><span>exact match · cost from usage · $15 cap</span></div></div>
+</div>
+</section>
+
+<script>
+{
+const MODELS = [
+  {n: "SubQ Savant", s: "Savant", i: .10, o: .50, w: 4e6},
+  {n: "Claude Haiku 5.5", s: "Haiku 5.5", i: .10, o: .50, w: 1e6, long: {over: 1e5, i: .50, o: 2.50}},
+  {n: "Claude Sonnet 5.5", s: "Sonnet 5.5", i: 2, o: 10, w: 1e6},
+  {n: "Claude Opus 5.5", s: "Opus 5.5", i: 4, o: 20, w: 1e6},
+];
+const cost = (m, p, o) => { if (p + o > m.w) return null; const r = m.long && p > m.long.over ? m.long : m; return (p * r.i + o * r.o) / 1e6; };
+const LOOKS = {
+  scope: {c: ["#9ea327", "#24abd0", "#bd3da8", "#22b95b"], ink: "#9fb4ba", grid: "rgba(150,190,200,.16)", font: "IBM Plex Mono", glow: true, graticule: true},
+  fiche: {c: ["#639fe4", "#e17f08", "#26b682", "#ba83cb"], ink: "#cfc9b6", grid: "rgba(232,226,207,.12)", font: "Courier Prime", crop: true},
+  board: {c: ["#ba9706", "#db7b82", "#53b621", "#669ee4"], ink: "#c9b48a", grid: "rgba(138,109,42,.28)", font: "Space Mono", lamps: true},
+};
+const money = v => v == null ? "n/a" : v < .01 ? "$" + v.toFixed(4) : v < 1 ? "$" + v.toFixed(3) : "$" + v.toFixed(2);
+const toks = p => p >= 1e6 ? (p / 1e6).toFixed(p % 1e6 ? 2 : 0) + "M" : p >= 1e3 ? Math.round(p / 1e3) + "K" : String(p);
+
+function setup(sec) {
+  const L = LOOKS[sec.dataset.look], svg = sec.querySelector(".fig svg"), rng = sec.querySelector("input"),
+        out = sec.querySelector("output"), read = sec.querySelector(".read");
+  let cursor = 5e5;
+  const draw = () => {
+    const W = svg.clientWidth, H = svg.clientHeight, o = +rng.value, narrow = W < 520;
+    out.textContent = o.toLocaleString("en") + " tokens";
+    const m = {l: narrow ? 58 : 62, r: narrow ? 70 : 104, t: 18, b: 40}, pw = W - m.l - m.r, ph = H - m.t - m.b;
+    const x0 = 3, x1 = Math.log10(4e6), y0 = -4, y1 = 1;
+    const X = p => m.l + (Math.log10(p) - x0) / (x1 - x0) * pw, Y = v => m.t + (1 - (Math.log10(v) - y0) / (y1 - y0)) * ph;
+    let g = "";
+    if (L.glow) g += `<defs><filter id="glow-${sec.dataset.look}"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>`;
+    if (L.graticule) {
+      for (let i = 0; i <= 10; i++) g += `<line x1="${m.l + i * pw / 10}" x2="${m.l + i * pw / 10}" y1="${m.t}" y2="${m.t + ph}" stroke="${L.grid}" stroke-dasharray="1 4"/>`;
+      for (let i = 0; i <= 8; i++) g += `<line x1="${m.l}" x2="${m.l + pw}" y1="${m.t + i * ph / 8}" y2="${m.t + i * ph / 8}" stroke="${L.grid}" stroke-dasharray="1 4"/>`;
+      for (let i = 0; i <= 50; i++) g += `<line x1="${m.l + i * pw / 50}" x2="${m.l + i * pw / 50}" y1="${m.t + ph / 2 - 3}" y2="${m.t + ph / 2 + 3}" stroke="${L.grid}"/>`;
+      g += `<rect x="${m.l}" y="${m.t}" width="${pw}" height="${ph}" fill="none" stroke="${L.grid}"/>`;
+    } else {
+      for (let e = y0; e <= y1; e++) g += `<line x1="${m.l}" x2="${m.l + pw}" y1="${Y(10 ** e)}" y2="${Y(10 ** e)}" stroke="${L.grid}"/>`;
+    }
+    if (L.crop) for (const [cx, cy, dx, dy] of [[m.l, m.t, 1, 1], [m.l + pw, m.t, -1, 1], [m.l, m.t + ph, 1, -1], [m.l + pw, m.t + ph, -1, -1]])
+      g += `<path d="M${cx} ${cy + 14 * dy}V${cy}H${cx + 14 * dx}" fill="none" stroke="${L.ink}" stroke-width="1.5"/>`;
+    const fs = narrow ? 11 : 12, bg = getComputedStyle(svg.parentNode.closest(".screen,.bezel,.look")).backgroundColor || "#000";
+    const halo = `paint-order="stroke" stroke="${bg}" stroke-width="5" stroke-linejoin="round"`;
+    for (const p of [1e3, 1e4, 1e5, 1e6, 4e6]) g += `<text x="${X(p)}" y="${m.t + ph + 18}" fill="${L.ink}" font-family="${L.font}" font-size="${fs}" text-anchor="middle">${toks(p)}</text>`;
+    g += `<text x="${m.l + pw / 2}" y="${H - 4}" fill="${L.ink}" font-family="${L.font}" font-size="${fs}" text-anchor="middle">prompt tokens</text>`;
+    for (let e = y0; e <= y1; e++) if (!narrow || e % 2 == 0) g += `<text x="${m.l - 8}" y="${Y(10 ** e) + 4}" fill="${L.ink}" font-family="${L.font}" font-size="${fs}" text-anchor="end">$${e < 0 ? (10 ** e).toFixed(-e) : 10 ** e}</text>`;
+    g += `<line x1="${X(1e6)}" x2="${X(1e6)}" y1="${m.t}" y2="${m.t + ph}" stroke="${L.ink}" stroke-dasharray="4 4" opacity=".55"/><text x="${X(1e6) - 6}" y="${m.t + 12}" fill="${L.ink}" font-family="${L.font}" font-size="${fs}" text-anchor="end" ${halo}>${narrow ? "1M window" : "Claude’s 1M window"}</text>`;
+    g += `<line x1="${X(1e5)}" x2="${X(1e5)}" y1="${m.t + ph * .55}" y2="${m.t + ph}" stroke="${L.ink}" stroke-dasharray="2 4" opacity=".45"/><text x="${X(1e5) + 6}" y="${m.t + ph - 8}" fill="${L.ink}" font-family="${L.font}" font-size="${fs}" ${halo}>${narrow ? "100K step" : "Haiku’s 100K price step"}</text>`;
+    const ps = []; for (let k = 0; k <= 240; k++) ps.push(Math.round(10 ** (x0 + (x1 - x0) * k / 240)));
+    ps.push(1e5, 100001, 1e6 - o, 4e6 - o); ps.sort((a, b) => a - b);
+    const ends = [], labels = [];
+    MODELS.forEach((md, i) => {
+      let d = "", last = null;
+      for (const p of ps) { const v = cost(md, p, o); if (v == null || v <= 0) continue; d += (d ? "L" : "M") + X(p).toFixed(1) + " " + Y(v).toFixed(1); last = [p, v]; }
+      g += `<path d="${d}" fill="none" stroke="${L.c[i]}" stroke-width="2" ${L.glow ? `filter="url(#glow-${sec.dataset.look})"` : ""}/>`;
+      if (last) ends.push({i, x: X(last[0]), y: Y(last[1])});
+    });
+    ends.sort((a, b) => a.y - b.y); for (let k = 1; k < ends.length; k++) if (ends[k].y - ends[k - 1].y < 15 && Math.abs(ends[k].x - ends[k - 1].x) < 60) ends[k].y = ends[k - 1].y + 15;
+    for (const e of ends) g += `<circle cx="${e.x}" cy="${e.y}" r="3.5" fill="${L.c[e.i]}"/><text x="${e.x + 7}" y="${e.y + 4}" fill="#eef1f1" font-family="${L.font}" font-size="${fs}" ${halo}>${MODELS[e.i].s}</text>`;
+    const cx = X(cursor);
+    g = g.replace(/<text[^>]*>(Claude’s 1M window|Haiku’s 100K price step|1M window|100K step)<\/text>/g, m => { labels.push(m); return ""; });
+    g += `<line x1="${cx}" x2="${cx}" y1="${m.t}" y2="${m.t + ph}" stroke="#eef1f1" stroke-width="1" opacity=".5"/>`;
+    MODELS.forEach((md, i) => { const v = cost(md, cursor, o); if (v) g += `<circle cx="${cx}" cy="${Y(v)}" r="5" fill="${L.c[i]}" stroke="#05080a" stroke-width="2"/>`; });
+    g += labels.join("") + `<rect x="${m.l}" y="${m.t}" width="${pw}" height="${ph}" fill="transparent"/>`;
+    svg.innerHTML = g;
+    const sv = cost(MODELS[0], cursor, o);
+    read.innerHTML = `<h4>At ${Math.round(cursor).toLocaleString("en")} prompt tokens</h4>` + MODELS.map((md, i) => {
+      const v = cost(md, cursor, o), r = i === 0 ? "" : v && sv ? (v / sv).toFixed(1) + "× Savant" : "over the 1M window";
+      return `<div class="r"><span class="sw" style="background:${L.c[i]};color:${L.c[i]}"></span><span>${md.n}</span><span class="v">${money(v)}</span>${r ? `<span class="x">${r}</span>` : ""}</div>`;
+    }).join("");
+    svg._x = p => p; svg._inv = px => 10 ** (x0 + (px - m.l) / pw * (x1 - x0));
+  };
+  svg.addEventListener("pointermove", ev => { const b = svg.getBoundingClientRect(); const p = svg._inv(ev.clientX - b.left); if (p >= 1e3 && p <= 4e6) { cursor = p; draw(); } });
+  rng.addEventListener("input", draw);
+  const ro = new ResizeObserver(draw); ro.observe(svg);
+}
+document.querySelectorAll(".look").forEach(setup);
+
+const grid = document.querySelector(".fi .grid");
+if (grid) grid.innerHTML = Array.from({length: 98}, (_, k) => `<i class="${k === 2 * 14 + 6 ? "on" : ""}"></i>`).join("");
+
+document.querySelectorAll(".bo svg[data-net]").forEach(s => {
+  const n = 8, xs = Array.from({length: n}, (_, k) => 30 + k * 48), dense = s.dataset.net === "dense";
+  const pairs = []; for (let a = 0; a < n; a++) for (let b = a + 1; b < n; b++) if (dense || b - a === 1 || (b === n - 1 && a % 3 === 0)) pairs.push([a, b]);
+  let g = "";
+  pairs.forEach(([a, b]) => { const h = 14 + (b - a) * 15; g += `<path d="M${xs[a]} 150 C${xs[a]} ${150 - h * 1.25} ${xs[b]} ${150 - h * 1.25} ${xs[b]} 150" fill="none" stroke="${dense ? "#db7b82" : "#ba9706"}" stroke-width="1.6" opacity="${dense ? .55 : .95}"/>`; });
+  xs.forEach((x, k) => { g += `<circle cx="${x}" cy="154" r="9" fill="#070504" stroke="#8a6d2a" stroke-width="3"/><circle cx="${x}" cy="180" r="5" fill="${dense || pairs.some(p => p.includes(k)) ? "#ba9706" : "#2a2218"}"/>`; });
+  s.innerHTML = g;
+});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+{
+ "id": "s2-2097152",
+ "kind": "full",
+ "max_tokens": 32000,
+ "seed": 2,
+ "target_tokens": 2097152,
+ "chars": 6390640,
+ "est_tokens": 2097454,
+ "answers_expected": {
+  "q1": "VD-9585-FD",
+  "q4": "NOT FOUND",
+  "q2": "T-287914",
+  "q3": 28
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Sondre Rønning?",
+  "q2": "Ticket T-874214 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-874214 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Stian Sletten?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T06:10:08Z",
+ "t_headers": 16.571,
+ "t_first_chunk": 44.103,
+ "t_first_token": 130.933,
+ "t_total": 131.066,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 13592,
+  "prompt_tokens": 2080475,
+  "total_tokens": 2094067,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 13552,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\": \"VD-9585-FD\", \"q2\": \"T-287914\", \"q3\": 183, \"q4\": \"NOT FOUND\"}",
+ "reasoning_chars": 62094,
+ "reasoning": null,
+ "arrivals": {
+  "n": 8,
+  "first": 130.9326225828845,
+  "p10": 130.933,
+  "p50": 130.936,
+  "p90": 131.027,
+  "last": 131.02675624983385
+ },
+ "answers_got": {
+  "q1": "VD-9585-FD",
+  "q2": "T-287914",
+  "q3": 183,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": true,
+  "q4": true,
+  "q3": false,
+  "q3_got": 183,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.21484,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/s2-2097152.txt (encoded by SubQ; not in the public repository)"
+}

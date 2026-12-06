@@ -1,0 +1,76 @@
+{
+ "id": "s5-2097152",
+ "kind": "full",
+ "max_tokens": 32000,
+ "seed": 5,
+ "target_tokens": 2097152,
+ "chars": 6390417,
+ "est_tokens": 2097381,
+ "answers_expected": {
+  "q1": "DZ-3386-XB",
+  "q4": "NOT FOUND",
+  "q2": "T-596248",
+  "q3": 30
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Vegard Brekke?",
+  "q2": "Ticket T-804481 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-804481 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Hilde Sæther?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T06:45:41Z",
+ "t_headers": 17.197,
+ "t_first_chunk": 48.795,
+ "t_first_token": 145.451,
+ "t_total": 145.652,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 15671,
+  "prompt_tokens": 2080532,
+  "total_tokens": 2096203,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 15637,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\":\"DZ-3386-XB\",\"q2\":\"T-596248\",\"q3\":216,\"q4\":\"NOT FOUND\"}",
+ "reasoning_chars": 67086,
+ "reasoning": null,
+ "arrivals": {
+  "n": 6,
+  "first": 145.45125345909037,
+  "p10": 145.451,
+  "p50": 145.462,
+  "p90": 145.578,
+  "last": 145.5777858751826
+ },
+ "answers_got": {
+  "q1": "DZ-3386-XB",
+  "q2": "T-596248",
+  "q3": 216,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": true,
+  "q4": true,
+  "q3": false,
+  "q3_got": 216,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.21589,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/s5-2097152.txt (encoded by SubQ; not in the public repository)"
+}

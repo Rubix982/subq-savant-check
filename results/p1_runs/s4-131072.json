@@ -1,0 +1,76 @@
+{
+ "id": "s4-131072",
+ "kind": "full",
+ "max_tokens": 32000,
+ "seed": 4,
+ "target_tokens": 131072,
+ "chars": 400077,
+ "est_tokens": 131308,
+ "answers_expected": {
+  "q1": "AW-4727-EX",
+  "q4": "NOT FOUND",
+  "q2": "T-480887",
+  "q3": 28
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Sondre Rønning?",
+  "q2": "Ticket T-638995 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-638995 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Magnus Berg?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T06:26:11Z",
+ "t_headers": 4.526,
+ "t_first_chunk": 4.527,
+ "t_first_token": 42.265,
+ "t_total": 42.369,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 7829,
+  "prompt_tokens": 131115,
+  "total_tokens": 138944,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 7789,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\": \"AW-4727-EX\", \"q2\": \"T-480887\", \"q3\": 27, \"q4\": \"NOT FOUND\"}",
+ "reasoning_chars": 29822,
+ "reasoning": null,
+ "arrivals": {
+  "n": 8,
+  "first": 42.26530149998143,
+  "p10": 42.265,
+  "p50": 42.316,
+  "p90": 42.366,
+  "last": 42.365755249978974
+ },
+ "answers_got": {
+  "q1": "AW-4727-EX",
+  "q2": "T-480887",
+  "q3": 27,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": true,
+  "q4": true,
+  "q3": false,
+  "q3_got": 27,
+  "q3_within_10pct": true
+ },
+ "cost_usd": 0.01703,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/s4-131072.txt (encoded by SubQ; not in the public repository)"
+}

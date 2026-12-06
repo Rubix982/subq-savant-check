@@ -1,0 +1,76 @@
+{
+ "id": "s3-3900000",
+ "kind": "full",
+ "max_tokens": 32000,
+ "seed": 3,
+ "target_tokens": 3900000,
+ "chars": 11883522,
+ "est_tokens": 3900258,
+ "answers_expected": {
+  "q1": "SZ-4249-YM",
+  "q4": "NOT FOUND",
+  "q2": "T-512374",
+  "q3": 19
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Solveig Vik?",
+  "q2": "Ticket T-157723 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-157723 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Vegard Engen?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T06:22:35Z",
+ "t_headers": 17.597,
+ "t_first_chunk": 69.553,
+ "t_first_token": 216.048,
+ "t_total": 216.178,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 21540,
+  "prompt_tokens": 3866884,
+  "total_tokens": 3888424,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 21500,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\": \"SZ-4249-YM\", \"q2\": \"T-512374\", \"q3\": 337, \"q4\": \"NOT FOUND\"}",
+ "reasoning_chars": 98022,
+ "reasoning": null,
+ "arrivals": {
+  "n": 9,
+  "first": 216.0484576250892,
+  "p10": 216.048,
+  "p50": 216.049,
+  "p90": 216.147,
+  "last": 216.14705975004472
+ },
+ "answers_got": {
+  "q1": "SZ-4249-YM",
+  "q2": "T-512374",
+  "q3": 337,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": true,
+  "q4": true,
+  "q3": false,
+  "q3_got": 337,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.39746,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/s3-3900000.txt (encoded by SubQ; not in the public repository)"
+}

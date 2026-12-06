@@ -1,0 +1,61 @@
+{
+ "id": "p102-2097152",
+ "kind": "probe",
+ "max_tokens": 16,
+ "seed": 102,
+ "target_tokens": 2097152,
+ "chars": 6390479,
+ "est_tokens": 2097401,
+ "answers_expected": {
+  "q1": "SL-7488-YA",
+  "q4": "NOT FOUND",
+  "q2": "T-444298",
+  "q3": 0
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Hanne Foss?",
+  "q2": "Ticket T-837005 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-837005 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Kari Bråten?"
+ },
+ "gen_version": 1,
+ "stream": false,
+ "started": "2026-12-06T06:56:44Z",
+ "t_total": 36.069,
+ "finish_reason": "length",
+ "usage": {
+  "completion_tokens": 16,
+  "prompt_tokens": 2079841,
+  "total_tokens": 2079857,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 16,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "",
+ "reasoning_chars": 146,
+ "reasoning": null,
+ "arrivals": null,
+ "answers_got": null,
+ "score": {
+  "q1": false,
+  "q2": false,
+  "q4": false,
+  "q3": false,
+  "q3_got": null,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.20799,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/p102-2097152.txt (encoded by SubQ; not in the public repository)"
+}

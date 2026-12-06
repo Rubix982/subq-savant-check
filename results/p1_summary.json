@@ -1,0 +1,406 @@
+{
+ "pilot_seed_0": {
+  "s0-1048576": {
+   "runs": 1,
+   "errors": [],
+   "finish_reasons": [
+    "stop"
+   ],
+   "right": {
+    "q1": 1,
+    "q2": 1,
+    "q3": 0,
+    "q4": 1
+   },
+   "q3_within_10pct": 0,
+   "q3_expected_vs_got": [
+    [
+     23,
+     78
+    ]
+   ],
+   "prompt_tokens_median": 1040450,
+   "reasoning_tokens_median": 15217,
+   "completion_tokens_median": 15257,
+   "t_headers_median_s": 15.969,
+   "t_first_token_median_s": 95.833,
+   "t_first_token_per_million_prompt_tokens_s": 92.107,
+   "t_total_median_s": 95.88,
+   "cost_usd": 0.1117
+  },
+  "s0-131072": {
+   "runs": 1,
+   "errors": [],
+   "finish_reasons": [
+    "stop"
+   ],
+   "right": {
+    "q1": 1,
+    "q2": 1,
+    "q3": 0,
+    "q4": 1
+   },
+   "q3_within_10pct": 1,
+   "q3_expected_vs_got": [
+    [
+     27,
+     25
+    ]
+   ],
+   "prompt_tokens_median": 128587,
+   "reasoning_tokens_median": 6614,
+   "completion_tokens_median": 6654,
+   "t_headers_median_s": null,
+   "t_first_token_median_s": null,
+   "t_first_token_per_million_prompt_tokens_s": null,
+   "t_total_median_s": 46.147,
+   "cost_usd": 0.0162
+  },
+  "s0-3900000": {
+   "runs": 1,
+   "errors": [],
+   "finish_reasons": [
+    "stop"
+   ],
+   "right": {
+    "q1": 1,
+    "q2": 0,
+    "q3": 0,
+    "q4": 1
+   },
+   "q3_within_10pct": 0,
+   "q3_expected_vs_got": [
+    [
+     18,
+     288
+    ]
+   ],
+   "prompt_tokens_median": 3866562,
+   "reasoning_tokens_median": 20099,
+   "completion_tokens_median": 20132,
+   "t_headers_median_s": 17.547,
+   "t_first_token_median_s": 203.226,
+   "t_first_token_per_million_prompt_tokens_s": 52.56,
+   "t_total_median_s": 203.403,
+   "cost_usd": 0.3967
+  }
+ },
+ "by_length": {
+  "131072": {
+   "runs": 5,
+   "errors": [],
+   "finish_reasons": [
+    "length",
+    "stop"
+   ],
+   "right": {
+    "q1": 4,
+    "q2": 4,
+    "q3": 1,
+    "q4": 4
+   },
+   "q3_within_10pct": 4,
+   "q3_expected_vs_got": [
+    [
+     26,
+     25
+    ],
+    [
+     17,
+     16
+    ],
+    [
+     27,
+     27
+    ],
+    [
+     28,
+     27
+    ],
+    [
+     13,
+     null
+    ]
+   ],
+   "prompt_tokens_median": 131176,
+   "reasoning_tokens_median": 9195,
+   "completion_tokens_median": 9228,
+   "t_headers_median_s": 2.816,
+   "t_first_token_median_s": 43.933,
+   "t_first_token_per_million_prompt_tokens_s": 334.916,
+   "t_total_median_s": 43.98,
+   "cost_usd": 0.1004
+  },
+  "524288": {
+   "runs": 5,
+   "errors": [],
+   "finish_reasons": [
+    "length",
+    "stop"
+   ],
+   "right": {
+    "q1": 1,
+    "q2": 1,
+    "q3": 0,
+    "q4": 1
+   },
+   "q3_within_10pct": 0,
+   "q3_expected_vs_got": [
+    [
+     25,
+     null
+    ],
+    [
+     21,
+     null
+    ],
+    [
+     29,
+     35
+    ],
+    [
+     13,
+     null
+    ],
+    [
+     28,
+     null
+    ]
+   ],
+   "prompt_tokens_median": 521073,
+   "reasoning_tokens_median": 32000,
+   "completion_tokens_median": 32000,
+   "t_headers_median_s": 11.456,
+   "t_first_token_median_s": 139.004,
+   "t_first_token_per_million_prompt_tokens_s": 266.681,
+   "t_total_median_s": 139.026,
+   "cost_usd": 0.3341
+  },
+  "1048576": {
+   "runs": 5,
+   "errors": [],
+   "finish_reasons": [
+    "length",
+    "stop"
+   ],
+   "right": {
+    "q1": 3,
+    "q2": 2,
+    "q3": 0,
+    "q4": 3
+   },
+   "q3_within_10pct": 1,
+   "q3_expected_vs_got": [
+    [
+     26,
+     null
+    ],
+    [
+     29,
+     31
+    ],
+    [
+     13,
+     65
+    ],
+    [
+     16,
+     null
+    ],
+    [
+     26,
+     91
+    ]
+   ],
+   "prompt_tokens_median": 1040980,
+   "reasoning_tokens_median": 25151,
+   "completion_tokens_median": 25184,
+   "t_headers_median_s": 16.228,
+   "t_first_token_median_s": 145.262,
+   "t_first_token_per_million_prompt_tokens_s": 139.483,
+   "t_total_median_s": 145.349,
+   "cost_usd": 0.5829
+  },
+  "2097152": {
+   "runs": 5,
+   "errors": [],
+   "finish_reasons": [
+    "stop"
+   ],
+   "right": {
+    "q1": 5,
+    "q2": 4,
+    "q3": 0,
+    "q4": 5
+   },
+   "q3_within_10pct": 1,
+   "q3_expected_vs_got": [
+    [
+     24,
+     100
+    ],
+    [
+     28,
+     183
+    ],
+    [
+     14,
+     250
+    ],
+    [
+     29,
+     30
+    ],
+    [
+     30,
+     216
+    ]
+   ],
+   "prompt_tokens_median": 2080532,
+   "reasoning_tokens_median": 17210,
+   "completion_tokens_median": 17250,
+   "t_headers_median_s": 17.187,
+   "t_first_token_median_s": 145.451,
+   "t_first_token_per_million_prompt_tokens_s": 69.91,
+   "t_total_median_s": 145.652,
+   "cost_usd": 1.0882
+  },
+  "3900000": {
+   "runs": 5,
+   "errors": [],
+   "finish_reasons": [
+    "stop"
+   ],
+   "right": {
+    "q1": 5,
+    "q2": 4,
+    "q3": 0,
+    "q4": 5
+   },
+   "q3_within_10pct": 0,
+   "q3_expected_vs_got": [
+    [
+     22,
+     280
+    ],
+    [
+     19,
+     105
+    ],
+    [
+     19,
+     337
+    ],
+    [
+     15,
+     420
+    ],
+    [
+     14,
+     385
+    ]
+   ],
+   "prompt_tokens_median": 3866884,
+   "reasoning_tokens_median": 17272,
+   "completion_tokens_median": 17312,
+   "t_headers_median_s": 17.902,
+   "t_first_token_median_s": 216.048,
+   "t_first_token_per_million_prompt_tokens_s": 55.871,
+   "t_total_median_s": 216.178,
+   "cost_usd": 1.9773
+  }
+ },
+ "probes": {
+  "4096": {
+   "prompt_tokens": [
+    4336,
+    4366
+   ],
+   "t_total_s": [
+    1.498,
+    1.252
+   ],
+   "errors": [],
+   "cached_tokens": [
+    0,
+    0
+   ]
+  },
+  "131072": {
+   "prompt_tokens": [
+    130195,
+    130526
+   ],
+   "t_total_s": [
+    2.084,
+    2.791
+   ],
+   "errors": [],
+   "cached_tokens": [
+    0,
+    0
+   ]
+  },
+  "524288": {
+   "prompt_tokens": [
+    519971,
+    519673
+   ],
+   "t_total_s": [
+    9.215,
+    14.571
+   ],
+   "errors": [],
+   "cached_tokens": [
+    0,
+    0
+   ]
+  },
+  "1048576": {
+   "prompt_tokens": [
+    1040157,
+    1039974
+   ],
+   "t_total_s": [
+    50.279,
+    19.371
+   ],
+   "errors": [],
+   "cached_tokens": [
+    0,
+    0
+   ]
+  },
+  "2097152": {
+   "prompt_tokens": [
+    2079122,
+    2079841
+   ],
+   "t_total_s": [
+    49.474,
+    36.069
+   ],
+   "errors": [],
+   "cached_tokens": [
+    0,
+    0
+   ]
+  },
+  "3900000": {
+   "prompt_tokens": [
+    3865555,
+    3866348
+   ],
+   "t_total_s": [
+    86.781,
+    97.001
+   ],
+   "errors": [],
+   "cached_tokens": [
+    0,
+    0
+   ]
+  }
+ },
+ "total_cost_usd": 6.1357
+}

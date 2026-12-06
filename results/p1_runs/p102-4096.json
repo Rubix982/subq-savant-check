@@ -1,0 +1,61 @@
+{
+ "id": "p102-4096",
+ "kind": "probe",
+ "max_tokens": 16,
+ "seed": 102,
+ "target_tokens": 4096,
+ "chars": 13196,
+ "est_tokens": 4331,
+ "answers_expected": {
+  "q1": "DC-2686-KH",
+  "q4": "NOT FOUND",
+  "q2": "T-332118",
+  "q3": 0
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Knut Kleven?",
+  "q2": "Ticket T-655696 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-655696 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Marit Dahl?"
+ },
+ "gen_version": 1,
+ "stream": false,
+ "started": "2026-12-06T06:56:04Z",
+ "t_total": 1.252,
+ "finish_reason": "length",
+ "usage": {
+  "completion_tokens": 16,
+  "prompt_tokens": 4366,
+  "total_tokens": 4382,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 16,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "",
+ "reasoning_chars": 134,
+ "reasoning": null,
+ "arrivals": null,
+ "answers_got": null,
+ "score": {
+  "q1": false,
+  "q2": false,
+  "q4": false,
+  "q3": false,
+  "q3_got": null,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.00044,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/p102-4096.txt (encoded by SubQ; not in the public repository)"
+}

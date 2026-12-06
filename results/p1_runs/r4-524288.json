@@ -1,0 +1,76 @@
+{
+ "id": "r4-524288",
+ "kind": "rerun",
+ "max_tokens": 128000,
+ "seed": 4,
+ "target_tokens": 524288,
+ "chars": 1598170,
+ "est_tokens": 524531,
+ "answers_expected": {
+  "q1": "UC-8187-BH",
+  "q4": "NOT FOUND",
+  "q2": "T-730636",
+  "q3": 13
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Even Lunde?",
+  "q2": "Ticket T-188073 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-188073 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Liv Tangen?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T07:45:50Z",
+ "t_headers": 10.748,
+ "t_first_chunk": 10.75,
+ "t_first_token": 302.381,
+ "t_total": 302.394,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 53451,
+  "prompt_tokens": 521073,
+  "total_tokens": 574524,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 53418,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\":\"UC-8187-BH\",\"q2\":\"T-730636\",\"q3\":47,\"q4\":\"NOT FOUND\"}",
+ "reasoning_chars": 188346,
+ "reasoning": null,
+ "arrivals": {
+  "n": 7,
+  "first": 302.3811302080285,
+  "p10": 302.381,
+  "p50": 302.385,
+  "p90": 302.389,
+  "last": 302.3886247500777
+ },
+ "answers_got": {
+  "q1": "UC-8187-BH",
+  "q2": "T-730636",
+  "q3": 47,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": true,
+  "q4": true,
+  "q3": false,
+  "q3_got": 47,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.07883,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/r4-524288.txt (encoded by SubQ; not in the public repository)"
+}

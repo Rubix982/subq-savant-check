@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+runs/
+data/
+# SubQ's own pages, scripts and images: fetched again by scripts/fetch_sources.sh, checked against SHA256SUMS
+sources/raw/*
+!sources/raw/SHA256SUMS
+!sources/raw/fetched_at.txt
+sources/savant-blog-text.txt
+# SubQ's encoded reasoning for each request
+results/p1_reasoning/
+

@@ -1,0 +1,76 @@
+{
+ "id": "s1-2097152",
+ "kind": "full",
+ "max_tokens": 32000,
+ "seed": 1,
+ "target_tokens": 2097152,
+ "chars": 6390454,
+ "est_tokens": 2097393,
+ "answers_expected": {
+  "q1": "UC-4125-KP",
+  "q4": "NOT FOUND",
+  "q2": "T-111288",
+  "q3": 24
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Frida Berg?",
+  "q2": "Ticket T-793708 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-793708 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Marit Nesheim?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T05:57:57Z",
+ "t_headers": 17.089,
+ "t_first_chunk": 52.788,
+ "t_first_token": 212.049,
+ "t_total": 212.059,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 27481,
+  "prompt_tokens": 2080245,
+  "total_tokens": 2107726,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 27441,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\": \"UC-4125-KP\", \"q2\": \"T-111288\", \"q3\": 100, \"q4\": \"NOT FOUND\"}",
+ "reasoning_chars": 111958,
+ "reasoning": null,
+ "arrivals": {
+  "n": 8,
+  "first": 212.04937199992128,
+  "p10": 212.049,
+  "p50": 212.051,
+  "p90": 212.052,
+  "last": 212.05197049980052
+ },
+ "answers_got": {
+  "q1": "UC-4125-KP",
+  "q2": "T-111288",
+  "q3": 100,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": true,
+  "q4": true,
+  "q3": false,
+  "q3_got": 100,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.22176,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/s1-2097152.txt (encoded by SubQ; not in the public repository)"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "r5-131072",
+ "kind": "rerun",
+ "max_tokens": 128000,
+ "seed": 5,
+ "target_tokens": 131072,
+ "chars": 400130,
+ "est_tokens": 131326,
+ "answers_expected": {
+  "q1": "VP-6193-PB",
+  "q4": "NOT FOUND",
+  "q2": "T-902350",
+  "q3": 13
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Liv Aas?",
+  "q2": "Ticket T-352252 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-352252 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Live Foss?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T07:22:31Z",
+ "t_headers": 7.196,
+ "t_first_chunk": 7.207,
+ "t_first_token": 153.439,
+ "t_total": 153.497,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 27351,
+  "prompt_tokens": 131071,
+  "total_tokens": 158422,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 27311,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\": \"VP-6193-PB\", \"q2\": \"T-902350\", \"q3\": 12, \"q4\": \"NOT FOUND\"}",
+ "reasoning_chars": 87246,
+ "reasoning": null,
+ "arrivals": {
+  "n": 7,
+  "first": 153.43941433401778,
+  "p10": 153.439,
+  "p50": 153.44,
+  "p90": 153.48,
+  "last": 153.47997291688807
+ },
+ "answers_got": {
+  "q1": "VP-6193-PB",
+  "q2": "T-902350",
+  "q3": 12,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": true,
+  "q4": true,
+  "q3": false,
+  "q3_got": 12,
+  "q3_within_10pct": true
+ },
+ "cost_usd": 0.02678,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/r5-131072.txt (encoded by SubQ; not in the public repository)"
+}

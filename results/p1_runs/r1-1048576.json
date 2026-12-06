@@ -1,0 +1,71 @@
+{
+ "id": "r1-1048576",
+ "kind": "rerun",
+ "max_tokens": 128000,
+ "seed": 1,
+ "target_tokens": 1048576,
+ "chars": 3195659,
+ "est_tokens": 1048838,
+ "answers_expected": {
+  "q1": "NR-1954-JG",
+  "q4": "NOT FOUND",
+  "q2": "T-926083",
+  "q3": 26
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Lars Nesheim?",
+  "q2": "Ticket T-865337 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-865337 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Ragnhild Nesheim?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T08:02:10Z",
+ "t_headers": 16.251,
+ "t_first_chunk": 17.575,
+ "t_first_token": 653.723,
+ "t_total": 653.739,
+ "finish_reason": "length",
+ "usage": {
+  "completion_tokens": 128000,
+  "prompt_tokens": 1040980,
+  "total_tokens": 1168980,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 128000,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "",
+ "reasoning_chars": 363038,
+ "reasoning": null,
+ "arrivals": {
+  "n": 1,
+  "first": 653.7234487500973,
+  "p10": 653.723,
+  "p50": 653.723,
+  "p90": 653.723,
+  "last": 653.7234487500973
+ },
+ "answers_got": null,
+ "score": {
+  "q1": false,
+  "q2": false,
+  "q4": false,
+  "q3": false,
+  "q3_got": null,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.1681,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/r1-1048576.txt (encoded by SubQ; not in the public repository)"
+}

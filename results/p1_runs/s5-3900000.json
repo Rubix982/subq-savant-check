@@ -1,0 +1,76 @@
+{
+ "id": "s5-3900000",
+ "kind": "full",
+ "max_tokens": 32000,
+ "seed": 5,
+ "target_tokens": 3900000,
+ "chars": 11883438,
+ "est_tokens": 3900230,
+ "answers_expected": {
+  "q1": "XS-8324-DA",
+  "q4": "NOT FOUND",
+  "q2": "T-699907",
+  "q3": 14
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Henrik Kleven?",
+  "q2": "Ticket T-489106 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-489106 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Live Sæther?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T06:48:08Z",
+ "t_headers": 18.657,
+ "t_first_chunk": 118.971,
+ "t_first_token": 269.355,
+ "t_total": 269.585,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 21095,
+  "prompt_tokens": 3868457,
+  "total_tokens": 3889552,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 21055,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\": \"XS-8324-DA\", \"q2\": \"T-699907\", \"q3\": 385, \"q4\": \"NOT FOUND\"}",
+ "reasoning_chars": 97978,
+ "reasoning": null,
+ "arrivals": {
+  "n": 7,
+  "first": 269.35472474992275,
+  "p10": 269.355,
+  "p50": 269.359,
+  "p90": 269.412,
+  "last": 269.4119313748088
+ },
+ "answers_got": {
+  "q1": "XS-8324-DA",
+  "q2": "T-699907",
+  "q3": 385,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": true,
+  "q4": true,
+  "q3": false,
+  "q3_got": 385,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.39739,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/s5-3900000.txt (encoded by SubQ; not in the public repository)"
+}

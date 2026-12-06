@@ -1,0 +1,76 @@
+{
+ "id": "s4-2097152",
+ "kind": "full",
+ "max_tokens": 32000,
+ "seed": 4,
+ "target_tokens": 2097152,
+ "chars": 6390465,
+ "est_tokens": 2097397,
+ "answers_expected": {
+  "q1": "MK-5003-FY",
+  "q4": "NOT FOUND",
+  "q2": "T-482761",
+  "q3": 29
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Anders Hagen?",
+  "q2": "Ticket T-864618 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-864618 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Knut Moen?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T06:32:33Z",
+ "t_headers": 17.869,
+ "t_first_chunk": 42.392,
+ "t_first_token": 171.814,
+ "t_total": 171.837,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 21866,
+  "prompt_tokens": 2080893,
+  "total_tokens": 2102759,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 21833,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\":\"MK-5003-FY\",\"q2\":\"T-482761\",\"q3\":30,\"q4\":\"NOT FOUND\"}",
+ "reasoning_chars": 98578,
+ "reasoning": null,
+ "arrivals": {
+  "n": 7,
+  "first": 171.81379466713406,
+  "p10": 171.814,
+  "p50": 171.814,
+  "p90": 171.824,
+  "last": 171.82384666707367
+ },
+ "answers_got": {
+  "q1": "MK-5003-FY",
+  "q2": "T-482761",
+  "q3": 30,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": true,
+  "q4": true,
+  "q3": false,
+  "q3_got": 30,
+  "q3_within_10pct": true
+ },
+ "cost_usd": 0.21902,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/s4-2097152.txt (encoded by SubQ; not in the public repository)"
+}

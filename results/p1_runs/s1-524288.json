@@ -1,0 +1,71 @@
+{
+ "id": "s1-524288",
+ "kind": "full",
+ "max_tokens": 32000,
+ "seed": 1,
+ "target_tokens": 524288,
+ "chars": 1598238,
+ "est_tokens": 524553,
+ "answers_expected": {
+  "q1": "WH-7994-XJ",
+  "q4": "NOT FOUND",
+  "q2": "T-212939",
+  "q3": 25
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Thea Torp?",
+  "q2": "Ticket T-674533 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-674533 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Vegard Skog?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T05:53:02Z",
+ "t_headers": 8.643,
+ "t_first_chunk": 8.645,
+ "t_first_token": 139.004,
+ "t_total": 139.026,
+ "finish_reason": "length",
+ "usage": {
+  "completion_tokens": 32000,
+  "prompt_tokens": 521237,
+  "total_tokens": 553237,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 32000,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "",
+ "reasoning_chars": 104054,
+ "reasoning": null,
+ "arrivals": {
+  "n": 1,
+  "first": 139.00397966708988,
+  "p10": 139.004,
+  "p50": 139.004,
+  "p90": 139.004,
+  "last": 139.00397966708988
+ },
+ "answers_got": null,
+ "score": {
+  "q1": false,
+  "q2": false,
+  "q4": false,
+  "q3": false,
+  "q3_got": null,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.06812,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/s1-524288.txt (encoded by SubQ; not in the public repository)"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "s3-2097152",
+ "kind": "full",
+ "max_tokens": 32000,
+ "seed": 3,
+ "target_tokens": 2097152,
+ "chars": 6390420,
+ "est_tokens": 2097382,
+ "answers_expected": {
+  "q1": "QW-8287-FK",
+  "q4": "NOT FOUND",
+  "q2": "T-272767",
+  "q3": 14
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Nils Lund?",
+  "q2": "Ticket T-502414 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-502414 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Bjørn Tangen?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T06:20:16Z",
+ "t_headers": 17.187,
+ "t_first_chunk": 35.442,
+ "t_first_token": 138.372,
+ "t_total": 138.521,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 17250,
+  "prompt_tokens": 2080698,
+  "total_tokens": 2097948,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 17210,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\": \"QW-8287-FK\", \"q2\": \"T-417139\", \"q3\": 250, \"q4\": \"NOT FOUND\"}",
+ "reasoning_chars": 78526,
+ "reasoning": null,
+ "arrivals": {
+  "n": 8,
+  "first": 138.37157774996012,
+  "p10": 138.372,
+  "p50": 138.372,
+  "p90": 138.52,
+  "last": 138.51993887498975
+ },
+ "answers_got": {
+  "q1": "QW-8287-FK",
+  "q2": "T-417139",
+  "q3": 250,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": false,
+  "q4": true,
+  "q3": false,
+  "q3_got": 250,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.21669,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/s3-2097152.txt (encoded by SubQ; not in the public repository)"
+}

@@ -1,0 +1,99 @@
+{
+ "sources": {
+  "homepage_html_sha256": "1d5398016d3626d3ea303583d6d85ccbf8bc8b07b90288281b3d03639355cf26",
+  "ttft_png_sha256": "43ea8fed947ba14fdc4887601931a2263ff1c41948a1142369c779216ee92d51",
+  "ruler_png_sha256": "4df03ea853fe1c9ece48848a4c45f57947f570f52d8193a44d647364b547e858"
+ },
+ "compute_chart": {
+  "labels_in_svg": [
+   "1,157",
+   "2.0"
+  ],
+  "points": {
+   "131072": {
+    "dense_pflop_read": 1.23,
+    "pflop_if_4_n2_16384": 1.13,
+    "ssa_pflop_read": 0.0,
+    "stated_ratio": 23,
+    "ssa_pflop_implied_by_ratio": 0.053,
+    "ssa_flop_per_token_implied": 4.08
+   },
+   "524288": {
+    "dense_pflop_read": 18.82,
+    "pflop_if_4_n2_16384": 18.01,
+    "ssa_pflop_read": 0.41,
+    "stated_ratio": 72,
+    "ssa_pflop_implied_by_ratio": 0.261,
+    "ssa_flop_per_token_implied": 4.99
+   },
+   "1048576": {
+    "dense_pflop_read": 72.42,
+    "pflop_if_4_n2_16384": 72.06,
+    "ssa_pflop_read": 0.41,
+    "stated_ratio": 114,
+    "ssa_pflop_implied_by_ratio": 0.635,
+    "ssa_flop_per_token_implied": 6.06
+   },
+   "2097152": {
+    "dense_pflop_read": 289.28,
+    "pflop_if_4_n2_16384": 288.23,
+    "ssa_pflop_read": 0.82,
+    "stated_ratio": 266,
+    "ssa_pflop_implied_by_ratio": 1.088,
+    "ssa_flop_per_token_implied": 5.19
+   },
+   "4194304": {
+    "dense_pflop_read": 1157.12,
+    "pflop_if_4_n2_16384": 1152.92,
+    "ssa_pflop_read": 2.05,
+    "stated_ratio": 575,
+    "ssa_pflop_implied_by_ratio": 2.012,
+    "ssa_flop_per_token_implied": 4.8
+   }
+  },
+  "dense_flop_per_n_squared_at_4M": 65775,
+  "reading": "dense = 4\u00b7n\u00b2\u00b7d with d about 16,384: every query scored against every key, the full square",
+  "dense_4M_if_causal_half_pflop": 578.6,
+  "ratio_at_4M_if_dense_counted_causal": 288,
+  "ssa_cost_per_token_note": "implied SSA FLOP per token (\u00d71e8) by length; constant if SSA were exactly linear"
+ },
+ "ttft": {
+  "4096": {
+   "seconds": 0.17,
+   "seconds_per_million": 41.5
+  },
+  "524288": {
+   "seconds": 5.85,
+   "seconds_per_million": 11.16
+  },
+  "1048576": {
+   "seconds": 10.28,
+   "seconds_per_million": 9.8
+  },
+  "2097152": {
+   "seconds": 21.35,
+   "seconds_per_million": 10.18
+  },
+  "3145728": {
+   "seconds": 32.8,
+   "seconds_per_million": 10.43
+  },
+  "4194304": {
+   "seconds": 45.0,
+   "seconds_per_million": 10.73
+  }
+ },
+ "ttft_ratio_4M_over_1M": 4.38,
+ "ttft_fit_seconds": {
+  "linear_s_per_million": 9.5,
+  "quadratic_s_per_million_sq": 0.294,
+  "quadratic_share_at_4M": 0.115
+ },
+ "ruler": {
+  "131072": 98.0,
+  "1048576": 97.5,
+  "2097152": 97.2,
+  "3145728": 95.0,
+  "4194304": 92.6
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "id": "s0-131072",
+ "seed": 0,
+ "target_tokens": 131072,
+ "chars": 391786,
+ "est_tokens": 131319,
+ "answers_expected": {
+  "q1": "EU-2159-LF",
+  "q4": "NOT FOUND",
+  "q2": "T-897869",
+  "q3": 27
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Per Lunde?",
+  "q2": "Ticket T-839105 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-839105 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Sondre Engen?"
+ },
+ "gen_version": 1,
+ "stream": false,
+ "started": "2026-12-06T05:37:25Z",
+ "t_total": 46.147,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 6654,
+  "prompt_tokens": 128587,
+  "total_tokens": 135241,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 6614,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\": \"EU-2159-LF\", \"q2\": \"T-897869\", \"q3\": 25, \"q4\": \"NOT FOUND\"}",
+ "reasoning_chars": 24274,
+ "answers_got": {
+  "q1": "EU-2159-LF",
+  "q2": "T-897869",
+  "q3": 25,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": true,
+  "q4": true,
+  "q3": false,
+  "q3_got": 25,
+  "q3_within_10pct": true
+ },
+ "cost_usd": 0.01619,
+ "cost_basis": "usage"
+}

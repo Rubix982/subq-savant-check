@@ -1,0 +1,76 @@
+{
+ "id": "s2-131072",
+ "kind": "full",
+ "max_tokens": 32000,
+ "seed": 2,
+ "target_tokens": 131072,
+ "chars": 400115,
+ "est_tokens": 131321,
+ "answers_expected": {
+  "q1": "DV-7380-QW",
+  "q4": "NOT FOUND",
+  "q2": "T-769969",
+  "q3": 17
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Rune Strand?",
+  "q2": "Ticket T-436794 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-436794 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Liv Bjerke?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T06:04:26Z",
+ "t_headers": 2.049,
+ "t_first_chunk": 2.049,
+ "t_first_token": 43.933,
+ "t_total": 43.98,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 9228,
+  "prompt_tokens": 131176,
+  "total_tokens": 140404,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 9195,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\":\"DV-7380-QW\",\"q2\":\"T-769969\",\"q3\":16,\"q4\":\"NOT FOUND\"}",
+ "reasoning_chars": 34506,
+ "reasoning": null,
+ "arrivals": {
+  "n": 6,
+  "first": 43.93324145884253,
+  "p10": 43.933,
+  "p50": 43.946,
+  "p90": 43.977,
+  "last": 43.977342458907515
+ },
+ "answers_got": {
+  "q1": "DV-7380-QW",
+  "q2": "T-769969",
+  "q3": 16,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": true,
+  "q4": true,
+  "q3": false,
+  "q3_got": 16,
+  "q3_within_10pct": true
+ },
+ "cost_usd": 0.01773,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/s2-131072.txt (encoded by SubQ; not in the public repository)"
+}

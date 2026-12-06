@@ -1,0 +1,88 @@
+[
+ {
+  "model": {
+   "name": "Llama 3.1 405B (dense)",
+   "d": 16384,
+   "layers": 126,
+   "heads": 128,
+   "kv_heads": 8,
+   "head_dim": 128,
+   "ffn": 53248,
+   "vocab": 128256,
+   "src": "arXiv 2407.21783, Table 3"
+  },
+  "attention_width_q": 16384,
+  "linear_flop_per_token": 807495794688,
+  "tokens_where_quadratic_part_equals_the_rest": 195578,
+  "quadratic_share": {
+   "8192": 0.04,
+   "32768": 0.144,
+   "131072": 0.401,
+   "1048576": 0.843,
+   "4194304": 0.955
+  },
+  "ten_x_input": {
+   "8,192 -> 81,920": 13.6,
+   "102,400 -> 1,024,000": 40.9,
+   "409,600 -> 4,096,000": 70.9
+  }
+ },
+ {
+  "model": {
+   "name": "Qwen3-32B (dense)",
+   "d": 5120,
+   "layers": 64,
+   "heads": 64,
+   "kv_heads": 8,
+   "head_dim": 128,
+   "vocab": 151936,
+   "src": "Qwen_Qwen3-32B.json",
+   "ffn": 25600
+  },
+  "attention_width_q": 8192,
+  "linear_flop_per_token": 63967068160,
+  "tokens_where_quadratic_part_equals_the_rest": 61004,
+  "quadratic_share": {
+   "8192": 0.118,
+   "32768": 0.349,
+   "131072": 0.682,
+   "1048576": 0.945,
+   "4194304": 0.986
+  },
+  "ten_x_input": {
+   "8,192 -> 81,920": 20.7,
+   "102,400 -> 1,024,000": 66.4,
+   "409,600 -> 4,096,000": 88.3
+  }
+ },
+ {
+  "model": {
+   "name": "Qwen3-235B-A22B (mixture of experts, 22B active)",
+   "d": 4096,
+   "layers": 94,
+   "heads": 64,
+   "kv_heads": 4,
+   "head_dim": 128,
+   "vocab": 151936,
+   "src": "Qwen_Qwen3-235B-A22B.json",
+   "experts": 128,
+   "active": 8,
+   "moe_ffn": 1536
+  },
+  "attention_width_q": 8192,
+  "linear_flop_per_token": 43135270912,
+  "tokens_where_quadratic_part_equals_the_rest": 28008,
+  "quadratic_share": {
+   "8192": 0.226,
+   "32768": 0.539,
+   "131072": 0.824,
+   "1048576": 0.974,
+   "4194304": 0.993
+  },
+  "ten_x_input": {
+   "8,192 -> 81,920": 30.4,
+   "102,400 -> 1,024,000": 80.7,
+   "409,600 -> 4,096,000": 94.2
+  }
+ }
+]

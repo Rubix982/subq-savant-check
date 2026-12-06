@@ -1,0 +1,76 @@
+{
+ "id": "s2-1048576",
+ "kind": "full",
+ "max_tokens": 32000,
+ "seed": 2,
+ "target_tokens": 1048576,
+ "chars": 3195536,
+ "est_tokens": 1048798,
+ "answers_expected": {
+  "q1": "PH-9971-DT",
+  "q4": "NOT FOUND",
+  "q2": "T-839591",
+  "q3": 29
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Hanne Berg?",
+  "q2": "Ticket T-376638 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-376638 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Marit Sandvik?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T06:07:42Z",
+ "t_headers": 16.203,
+ "t_first_chunk": 18.838,
+ "t_first_token": 145.262,
+ "t_total": 145.349,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 25184,
+  "prompt_tokens": 1041428,
+  "total_tokens": 1066612,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 25151,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\":\"PH-9971-DT\",\"q2\":\"T-362055\",\"q3\":31,\"q4\":\"NOT FOUND\"}",
+ "reasoning_chars": 95494,
+ "reasoning": null,
+ "arrivals": {
+  "n": 8,
+  "first": 145.2619953751564,
+  "p10": 145.262,
+  "p50": 145.263,
+  "p90": 145.315,
+  "last": 145.31509254220873
+ },
+ "answers_got": {
+  "q1": "PH-9971-DT",
+  "q2": "T-362055",
+  "q3": 31,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": false,
+  "q4": true,
+  "q3": false,
+  "q3_got": 31,
+  "q3_within_10pct": true
+ },
+ "cost_usd": 0.11673,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/s2-1048576.txt (encoded by SubQ; not in the public repository)"
+}

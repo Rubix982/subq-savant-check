@@ -1,0 +1,76 @@
+{
+ "id": "s4-3900000",
+ "kind": "full",
+ "max_tokens": 32000,
+ "seed": 4,
+ "target_tokens": 3900000,
+ "chars": 11883495,
+ "est_tokens": 3900249,
+ "answers_expected": {
+  "q1": "KM-1650-TS",
+  "q4": "NOT FOUND",
+  "q2": "T-361838",
+  "q3": 15
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Kristian Aune?",
+  "q2": "Ticket T-398881 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-398881 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Live Lie?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T06:35:25Z",
+ "t_headers": 17.791,
+ "t_first_chunk": 100.864,
+ "t_first_token": 222.821,
+ "t_total": 222.999,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 16739,
+  "prompt_tokens": 3866234,
+  "total_tokens": 3882973,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 16699,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\": \"KM-1650-TS\", \"q2\": \"T-361838\", \"q3\": 420, \"q4\": \"NOT FOUND\"}",
+ "reasoning_chars": 70406,
+ "reasoning": null,
+ "arrivals": {
+  "n": 8,
+  "first": 222.82121508405544,
+  "p10": 222.821,
+  "p50": 222.825,
+  "p90": 222.934,
+  "last": 222.9335744169075
+ },
+ "answers_got": {
+  "q1": "KM-1650-TS",
+  "q2": "T-361838",
+  "q3": 420,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": true,
+  "q4": true,
+  "q3": false,
+  "q3_got": 420,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.39499,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/s4-3900000.txt (encoded by SubQ; not in the public repository)"
+}

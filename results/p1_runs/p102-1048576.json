@@ -1,0 +1,61 @@
+{
+ "id": "p102-1048576",
+ "kind": "probe",
+ "max_tokens": 16,
+ "seed": 102,
+ "target_tokens": 1048576,
+ "chars": 3195604,
+ "est_tokens": 1048820,
+ "answers_expected": {
+  "q1": "MU-9186-EP",
+  "q4": "NOT FOUND",
+  "q2": "T-658860",
+  "q3": 0
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Nora Bjerke?",
+  "q2": "Ticket T-591419 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-591419 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Ola Lien?"
+ },
+ "gen_version": 1,
+ "stream": false,
+ "started": "2026-12-06T06:56:24Z",
+ "t_total": 19.371,
+ "finish_reason": "length",
+ "usage": {
+  "completion_tokens": 16,
+  "prompt_tokens": 1039974,
+  "total_tokens": 1039990,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 16,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "",
+ "reasoning_chars": 142,
+ "reasoning": null,
+ "arrivals": null,
+ "answers_got": null,
+ "score": {
+  "q1": false,
+  "q2": false,
+  "q4": false,
+  "q3": false,
+  "q3_got": null,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.10401,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/p102-1048576.txt (encoded by SubQ; not in the public repository)"
+}

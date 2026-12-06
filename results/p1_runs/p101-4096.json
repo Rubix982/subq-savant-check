@@ -1,0 +1,61 @@
+{
+ "id": "p101-4096",
+ "kind": "probe",
+ "max_tokens": 16,
+ "seed": 101,
+ "target_tokens": 4096,
+ "chars": 13158,
+ "est_tokens": 4319,
+ "answers_expected": {
+  "q1": "EW-8579-HM",
+  "q4": "NOT FOUND",
+  "q2": "T-985138",
+  "q3": 0
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Live Halvorsen?",
+  "q2": "Ticket T-336522 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-336522 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Frida Engen?"
+ },
+ "gen_version": 1,
+ "stream": false,
+ "started": "2026-12-06T06:52:42Z",
+ "t_total": 1.498,
+ "finish_reason": "length",
+ "usage": {
+  "completion_tokens": 16,
+  "prompt_tokens": 4336,
+  "total_tokens": 4352,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 16,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "",
+ "reasoning_chars": 142,
+ "reasoning": null,
+ "arrivals": null,
+ "answers_got": null,
+ "score": {
+  "q1": false,
+  "q2": false,
+  "q4": false,
+  "q3": false,
+  "q3_got": null,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.00044,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/p101-4096.txt (encoded by SubQ; not in the public repository)"
+}

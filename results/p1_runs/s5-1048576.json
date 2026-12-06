@@ -1,0 +1,76 @@
+{
+ "id": "s5-1048576",
+ "kind": "full",
+ "max_tokens": 32000,
+ "seed": 5,
+ "target_tokens": 1048576,
+ "chars": 3195630,
+ "est_tokens": 1048829,
+ "answers_expected": {
+  "q1": "GX-1036-DS",
+  "q4": "NOT FOUND",
+  "q2": "T-444547",
+  "q3": 26
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Ragnhild Haugen?",
+  "q2": "Ticket T-809516 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-809516 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Ola Dahl?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T06:43:46Z",
+ "t_headers": 17.453,
+ "t_first_chunk": 20.268,
+ "t_first_token": 114.449,
+ "t_total": 114.483,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 15477,
+  "prompt_tokens": 1041152,
+  "total_tokens": 1056629,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 15443,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\":\"GX-1036-DS\",\"q2\":\"T-444547\",\"q3\":91,\"q4\":\"NOT FOUND\"}",
+ "reasoning_chars": 70694,
+ "reasoning": null,
+ "arrivals": {
+  "n": 4,
+  "first": 114.4487798330374,
+  "p10": 114.449,
+  "p50": 114.452,
+  "p90": 114.454,
+  "last": 114.45421008300036
+ },
+ "answers_got": {
+  "q1": "GX-1036-DS",
+  "q2": "T-444547",
+  "q3": 91,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": true,
+  "q4": true,
+  "q3": false,
+  "q3_got": 91,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.11185,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/s5-1048576.txt (encoded by SubQ; not in the public repository)"
+}

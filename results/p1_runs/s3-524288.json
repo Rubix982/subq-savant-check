@@ -1,0 +1,76 @@
+{
+ "id": "s3-524288",
+ "kind": "full",
+ "max_tokens": 32000,
+ "seed": 3,
+ "target_tokens": 524288,
+ "chars": 1598195,
+ "est_tokens": 524539,
+ "answers_expected": {
+  "q1": "ZD-3628-XE",
+  "q4": "NOT FOUND",
+  "q2": "T-647847",
+  "q3": 29
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Even Sandvik?",
+  "q2": "Ticket T-603805 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-603805 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Solveig Rønning?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T06:16:00Z",
+ "t_headers": 11.456,
+ "t_first_chunk": 11.461,
+ "t_first_token": 126.906,
+ "t_total": 127.01,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 19237,
+  "prompt_tokens": 520819,
+  "total_tokens": 540056,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 19197,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\": \"ZD-3628-XE\", \"q2\": \"T-647847\", \"q3\": 35, \"q4\": \"NOT FOUND\"}",
+ "reasoning_chars": 86678,
+ "reasoning": null,
+ "arrivals": {
+  "n": 7,
+  "first": 126.90565254120156,
+  "p10": 126.906,
+  "p50": 126.907,
+  "p90": 126.931,
+  "last": 126.93077420815825
+ },
+ "answers_got": {
+  "q1": "ZD-3628-XE",
+  "q2": "T-647847",
+  "q3": 35,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": true,
+  "q4": true,
+  "q3": false,
+  "q3_got": 35,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.0617,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/s3-524288.txt (encoded by SubQ; not in the public repository)"
+}

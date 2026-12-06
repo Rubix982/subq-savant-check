@@ -1,0 +1,322 @@
+{
+ "prices": {
+  "SubQ Savant": {
+   "in": 0.1,
+   "out": 0.5,
+   "cached": 0.01,
+   "window": 4000000,
+   "src": "subq.ai/pricing, docs.subq.ai/using-the-api/models (fetched 2026-12-06)"
+  },
+  "Claude Haiku 5.5": {
+   "in": 0.1,
+   "out": 0.5,
+   "cached": 0.01,
+   "window": 1000000,
+   "long": {
+    "over": 100000,
+    "in": 0.5,
+    "out": 2.5,
+    "cached": 0.05
+   },
+   "src": "platform.claude.com/docs/en/about-claude/pricing (fetched 2026-12-06)"
+  },
+  "Claude Sonnet 5.5": {
+   "in": 2.0,
+   "out": 10.0,
+   "cached": 0.1,
+   "window": 1000000,
+   "src": "platform.claude.com/docs/en/about-claude/pricing (fetched 2026-12-06)"
+  },
+  "Claude Opus 5.5": {
+   "in": 4.0,
+   "out": 20.0,
+   "cached": 0.2,
+   "window": 1000000,
+   "src": "platform.claude.com/docs/en/about-claude/pricing (fetched 2026-12-06)"
+  }
+ },
+ "per_token_multiple_of_savant": {
+  "SubQ Savant": {
+   "input_x_savant": 1.0,
+   "output_x_savant": 1.0,
+   "cached_x_savant": 1.0
+  },
+  "Claude Haiku 5.5": {
+   "input_x_savant": 1.0,
+   "output_x_savant": 1.0,
+   "cached_x_savant": 1.0
+  },
+  "Claude Sonnet 5.5": {
+   "input_x_savant": 20.0,
+   "output_x_savant": 20.0,
+   "cached_x_savant": 10.0
+  },
+  "Claude Opus 5.5": {
+   "input_x_savant": 40.0,
+   "output_x_savant": 40.0,
+   "cached_x_savant": 20.0
+  }
+ },
+ "requests": [
+  {
+   "prompt": 10000,
+   "output": 2000,
+   "SubQ Savant": 0.002,
+   "Claude Haiku 5.5": 0.002,
+   "Claude Sonnet 5.5": 0.04,
+   "Claude Opus 5.5": 0.08,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": 1.0,
+    "Claude Sonnet 5.5": 20.0,
+    "Claude Opus 5.5": 40.0
+   }
+  },
+  {
+   "prompt": 10000,
+   "output": 20000,
+   "SubQ Savant": 0.011,
+   "Claude Haiku 5.5": 0.011,
+   "Claude Sonnet 5.5": 0.22,
+   "Claude Opus 5.5": 0.44,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": 1.0,
+    "Claude Sonnet 5.5": 20.0,
+    "Claude Opus 5.5": 40.0
+   }
+  },
+  {
+   "prompt": 50000,
+   "output": 2000,
+   "SubQ Savant": 0.006,
+   "Claude Haiku 5.5": 0.006,
+   "Claude Sonnet 5.5": 0.12,
+   "Claude Opus 5.5": 0.24,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": 1.0,
+    "Claude Sonnet 5.5": 20.0,
+    "Claude Opus 5.5": 40.0
+   }
+  },
+  {
+   "prompt": 50000,
+   "output": 20000,
+   "SubQ Savant": 0.015,
+   "Claude Haiku 5.5": 0.015,
+   "Claude Sonnet 5.5": 0.3,
+   "Claude Opus 5.5": 0.6,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": 1.0,
+    "Claude Sonnet 5.5": 20.0,
+    "Claude Opus 5.5": 40.0
+   }
+  },
+  {
+   "prompt": 100000,
+   "output": 2000,
+   "SubQ Savant": 0.011,
+   "Claude Haiku 5.5": 0.011,
+   "Claude Sonnet 5.5": 0.22,
+   "Claude Opus 5.5": 0.44,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": 1.0,
+    "Claude Sonnet 5.5": 20.0,
+    "Claude Opus 5.5": 40.0
+   }
+  },
+  {
+   "prompt": 100000,
+   "output": 20000,
+   "SubQ Savant": 0.02,
+   "Claude Haiku 5.5": 0.02,
+   "Claude Sonnet 5.5": 0.4,
+   "Claude Opus 5.5": 0.8,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": 1.0,
+    "Claude Sonnet 5.5": 20.0,
+    "Claude Opus 5.5": 40.0
+   }
+  },
+  {
+   "prompt": 100001,
+   "output": 2000,
+   "SubQ Savant": 0.011,
+   "Claude Haiku 5.5": 0.055,
+   "Claude Sonnet 5.5": 0.22,
+   "Claude Opus 5.5": 0.44,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": 5.0,
+    "Claude Sonnet 5.5": 20.0,
+    "Claude Opus 5.5": 40.0
+   }
+  },
+  {
+   "prompt": 100001,
+   "output": 20000,
+   "SubQ Savant": 0.02,
+   "Claude Haiku 5.5": 0.1,
+   "Claude Sonnet 5.5": 0.4,
+   "Claude Opus 5.5": 0.8,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": 5.0,
+    "Claude Sonnet 5.5": 20.0,
+    "Claude Opus 5.5": 40.0
+   }
+  },
+  {
+   "prompt": 200000,
+   "output": 2000,
+   "SubQ Savant": 0.021,
+   "Claude Haiku 5.5": 0.105,
+   "Claude Sonnet 5.5": 0.42,
+   "Claude Opus 5.5": 0.84,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": 5.0,
+    "Claude Sonnet 5.5": 20.0,
+    "Claude Opus 5.5": 40.0
+   }
+  },
+  {
+   "prompt": 200000,
+   "output": 20000,
+   "SubQ Savant": 0.03,
+   "Claude Haiku 5.5": 0.15,
+   "Claude Sonnet 5.5": 0.6,
+   "Claude Opus 5.5": 1.2,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": 5.0,
+    "Claude Sonnet 5.5": 20.0,
+    "Claude Opus 5.5": 40.0
+   }
+  },
+  {
+   "prompt": 500000,
+   "output": 2000,
+   "SubQ Savant": 0.051,
+   "Claude Haiku 5.5": 0.255,
+   "Claude Sonnet 5.5": 1.02,
+   "Claude Opus 5.5": 2.04,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": 5.0,
+    "Claude Sonnet 5.5": 20.0,
+    "Claude Opus 5.5": 40.0
+   }
+  },
+  {
+   "prompt": 500000,
+   "output": 20000,
+   "SubQ Savant": 0.06,
+   "Claude Haiku 5.5": 0.3,
+   "Claude Sonnet 5.5": 1.2,
+   "Claude Opus 5.5": 2.4,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": 5.0,
+    "Claude Sonnet 5.5": 20.0,
+    "Claude Opus 5.5": 40.0
+   }
+  },
+  {
+   "prompt": 900000,
+   "output": 2000,
+   "SubQ Savant": 0.091,
+   "Claude Haiku 5.5": 0.455,
+   "Claude Sonnet 5.5": 1.82,
+   "Claude Opus 5.5": 3.64,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": 5.0,
+    "Claude Sonnet 5.5": 20.0,
+    "Claude Opus 5.5": 40.0
+   }
+  },
+  {
+   "prompt": 900000,
+   "output": 20000,
+   "SubQ Savant": 0.1,
+   "Claude Haiku 5.5": 0.5,
+   "Claude Sonnet 5.5": 2.0,
+   "Claude Opus 5.5": 4.0,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": 5.0,
+    "Claude Sonnet 5.5": 20.0,
+    "Claude Opus 5.5": 40.0
+   }
+  },
+  {
+   "prompt": 1000000,
+   "output": 2000,
+   "SubQ Savant": 0.101,
+   "Claude Haiku 5.5": null,
+   "Claude Sonnet 5.5": null,
+   "Claude Opus 5.5": null,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": null,
+    "Claude Sonnet 5.5": null,
+    "Claude Opus 5.5": null
+   }
+  },
+  {
+   "prompt": 1000000,
+   "output": 20000,
+   "SubQ Savant": 0.11,
+   "Claude Haiku 5.5": null,
+   "Claude Sonnet 5.5": null,
+   "Claude Opus 5.5": null,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": null,
+    "Claude Sonnet 5.5": null,
+    "Claude Opus 5.5": null
+   }
+  },
+  {
+   "prompt": 2000000,
+   "output": 2000,
+   "SubQ Savant": 0.201,
+   "Claude Haiku 5.5": null,
+   "Claude Sonnet 5.5": null,
+   "Claude Opus 5.5": null,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": null,
+    "Claude Sonnet 5.5": null,
+    "Claude Opus 5.5": null
+   }
+  },
+  {
+   "prompt": 2000000,
+   "output": 20000,
+   "SubQ Savant": 0.21,
+   "Claude Haiku 5.5": null,
+   "Claude Sonnet 5.5": null,
+   "Claude Opus 5.5": null,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": null,
+    "Claude Sonnet 5.5": null,
+    "Claude Opus 5.5": null
+   }
+  },
+  {
+   "prompt": 3900000,
+   "output": 2000,
+   "SubQ Savant": 0.391,
+   "Claude Haiku 5.5": null,
+   "Claude Sonnet 5.5": null,
+   "Claude Opus 5.5": null,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": null,
+    "Claude Sonnet 5.5": null,
+    "Claude Opus 5.5": null
+   }
+  },
+  {
+   "prompt": 3900000,
+   "output": 20000,
+   "SubQ Savant": 0.4,
+   "Claude Haiku 5.5": null,
+   "Claude Sonnet 5.5": null,
+   "Claude Opus 5.5": null,
+   "ratios_vs_savant": {
+    "Claude Haiku 5.5": null,
+    "Claude Sonnet 5.5": null,
+    "Claude Opus 5.5": null
+   }
+  }
+ ]
+}

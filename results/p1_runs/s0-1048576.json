@@ -1,0 +1,63 @@
+{
+ "id": "s0-1048576",
+ "seed": 0,
+ "target_tokens": 1048576,
+ "chars": 3195537,
+ "est_tokens": 1048798,
+ "answers_expected": {
+  "q1": "XA-5079-CY",
+  "q4": "NOT FOUND",
+  "q2": "T-429272",
+  "q3": 23
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Silje Lund?",
+  "q2": "Ticket T-217190 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-217190 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Magnus Aas?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T05:38:11Z",
+ "t_headers": 15.969,
+ "t_first_token": 95.833,
+ "t_total": 95.88,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 15257,
+  "prompt_tokens": 1040450,
+  "total_tokens": 1055707,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 15217,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\": \"XA-5079-CY\", \"q2\": \"T-429272\", \"q3\": 78, \"q4\": \"NOT FOUND\"}",
+ "reasoning_chars": 66090,
+ "answers_got": {
+  "q1": "XA-5079-CY",
+  "q2": "T-429272",
+  "q3": 78,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": true,
+  "q4": true,
+  "q3": false,
+  "q3_got": 78,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.11167,
+ "cost_basis": "usage"
+}

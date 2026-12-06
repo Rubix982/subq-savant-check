@@ -1,0 +1,76 @@
+{
+ "id": "s1-3900000",
+ "kind": "full",
+ "max_tokens": 32000,
+ "seed": 1,
+ "target_tokens": 3900000,
+ "chars": 11883440,
+ "est_tokens": 3900231,
+ "answers_expected": {
+  "q1": "VE-2680-QX",
+  "q4": "NOT FOUND",
+  "q2": "T-654115",
+  "q3": 22
+ },
+ "questions": {
+  "q1": "What badge code was issued to contractor Marit Aune?",
+  "q2": "Ticket T-462531 was merged into another ticket, which may itself have been merged later. Following every merge, which ticket did T-462531 finally end up in?",
+  "q3": "How many log lines have site Tromsø and status quarantined (both on the same line)?",
+  "q4": "What badge code was issued to contractor Ola Bakken?"
+ },
+ "gen_version": 1,
+ "stream": true,
+ "started": "2026-12-06T06:01:30Z",
+ "t_headers": 17.902,
+ "t_first_chunk": 65.052,
+ "t_first_token": 175.583,
+ "t_total": 175.724,
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 17312,
+  "prompt_tokens": 3869309,
+  "total_tokens": 3886621,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 17272,
+   "rejected_prediction_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "content": "{\"q1\": \"VE-2680-QX\", \"q2\": \"T-624931\", \"q3\": 280, \"q4\": \"NOT FOUND\"}",
+ "reasoning_chars": 75454,
+ "reasoning": null,
+ "arrivals": {
+  "n": 8,
+  "first": 175.5827630420681,
+  "p10": 175.583,
+  "p50": 175.586,
+  "p90": 175.697,
+  "last": 175.6966082090512
+ },
+ "answers_got": {
+  "q1": "VE-2680-QX",
+  "q2": "T-624931",
+  "q3": 280,
+  "q4": "NOT FOUND"
+ },
+ "score": {
+  "q1": true,
+  "q2": false,
+  "q4": true,
+  "q3": false,
+  "q3_got": 280,
+  "q3_within_10pct": false
+ },
+ "cost_usd": 0.39559,
+ "cost_basis": "usage",
+ "reasoning_kept": "results/p1_reasoning/s1-3900000.txt (encoded by SubQ; not in the public repository)"
+}
