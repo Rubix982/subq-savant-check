@@ -10,6 +10,10 @@ request, "20x lower cost than Sonnet").
 uv venv .venv && uv pip install --python .venv/bin/python -r requirements.txt
 ```
 
+**For the Subquadratic team:** [REPORT.md](REPORT.md) has the settings, the results, the observations and the
+questions in one place; `results/p1_requests.csv` has one row per request; `scripts/export_prompt.py <id> <file>`
+rebuilds the exact prompt any request sent. Images of the findings are in `docs/`.
+
 The write-up is the page in `page/` ([SubQ Savant check](https://rubix982.github.io/open-concept-lab/demos/subq-savant-check/index.html)
 on Open Concept Lab).
 
